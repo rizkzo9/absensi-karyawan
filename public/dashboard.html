@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Absensi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="topbar">
+    <h1>📊 Dashboard Absensi</h1>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <form id="absenForm">
+    <input type="text" id="nama" placeholder="Nama Karyawan" required>
+    <select id="status" required>
+      <option value="">Pilih Status</option>
+      <option>Hadir</option>
+      <option>Izin</option>
+      <option>Sakit</option>
+      <option>Alfa</option>
+    </select>
+    <button type="submit">Simpan</button>
+  </form>
+
+  <h2>Data Absensi</h2>
+  <table id="tabel">
+    <thead>
+      <tr>
+        <th>Nama</th>
+        <th>Status</th>
+        <th>Tanggal</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <h2>Statistik Absensi</h2>
+  <div class="filter-nama">
+    <label for="filterNama">Pilih Nama:</label>
+    <select id="filterNama">
+      <option value="">-- Semua Karyawan --</option>
+    </select>
+  </div>
+  
+  <canvas id="absenChart"></canvas>
+
+  <script src="script.js"></script>
+  <script src="chart.js"></script>
+</body>
+</html>
